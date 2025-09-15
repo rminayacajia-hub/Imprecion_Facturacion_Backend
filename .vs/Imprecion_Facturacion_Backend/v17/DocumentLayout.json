@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF6B2C7-106F-4845-A064-51131B097398}|Imprecion_Facturacion_Backend.csproj|c:\\users\\hc_18\\onedrive\\escritorio\\deber_facturacion\\imprecion_facturacion_backend\\controllers\\detallefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF6B2C7-106F-4845-A064-51131B097398}|Imprecion_Facturacion_Backend.csproj|solutionrelative:controllers\\detallefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF6B2C7-106F-4845-A064-51131B097398}|Imprecion_Facturacion_Backend.csproj|c:\\users\\hc_18\\onedrive\\escritorio\\deber_facturacion\\imprecion_facturacion_backend\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF6B2C7-106F-4845-A064-51131B097398}|Imprecion_Facturacion_Backend.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF6B2C7-106F-4845-A064-51131B097398}|Imprecion_Facturacion_Backend.csproj|c:\\users\\hc_18\\onedrive\\escritorio\\deber_facturacion\\imprecion_facturacion_backend\\imprecion_facturacion_backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9AF6B2C7-106F-4845-A064-51131B097398}|Imprecion_Facturacion_Backend.csproj|solutionrelative:imprecion_facturacion_backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF6B2C7-106F-4845-A064-51131B097398}|Imprecion_Facturacion_Backend.csproj|c:\\users\\hc_18\\onedrive\\escritorio\\deber_facturacion\\imprecion_facturacion_backend\\controllers\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF6B2C7-106F-4845-A064-51131B097398}|Imprecion_Facturacion_Backend.csproj|solutionrelative:controllers\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF6B2C7-106F-4845-A064-51131B097398}|Imprecion_Facturacion_Backend.csproj|c:\\users\\hc_18\\onedrive\\escritorio\\deber_facturacion\\imprecion_facturacion_backend\\controllers\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF6B2C7-106F-4845-A064-51131B097398}|Imprecion_Facturacion_Backend.csproj|solutionrelative:controllers\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF6B2C7-106F-4845-A064-51131B097398}|Imprecion_Facturacion_Backend.csproj|c:\\users\\hc_18\\onedrive\\escritorio\\deber_facturacion\\imprecion_facturacion_backend\\controllers\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF6B2C7-106F-4845-A064-51131B097398}|Imprecion_Facturacion_Backend.csproj|solutionrelative:controllers\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T23:23:20.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Imprecion_Facturacion_Backend",
+              "DocumentMoniker": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\Imprecion_Facturacion_Backend.csproj",
+              "RelativeDocumentMoniker": "Imprecion_Facturacion_Backend.csproj",
+              "ToolTip": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\Imprecion_Facturacion_Backend.csproj",
+              "RelativeToolTip": "Imprecion_Facturacion_Backend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-14T22:57:50.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\Controllers\\Factura.cs",
+              "RelativeDocumentMoniker": "Controllers\\Factura.cs",
+              "ToolTip": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\Controllers\\Factura.cs",
+              "RelativeToolTip": "Controllers\\Factura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T22:45:59.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DetalleFactura.cs",
+              "DocumentMoniker": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\Controllers\\DetalleFactura.cs",
+              "RelativeDocumentMoniker": "Controllers\\DetalleFactura.cs",
+              "ToolTip": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\Controllers\\DetalleFactura.cs",
+              "RelativeToolTip": "Controllers\\DetalleFactura.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T22:44:06.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\Controllers\\Producto.cs",
+              "RelativeDocumentMoniker": "Controllers\\Producto.cs",
+              "ToolTip": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\Controllers\\Producto.cs",
+              "RelativeToolTip": "Controllers\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T22:42:54.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\Controllers\\Cliente.cs",
+              "RelativeDocumentMoniker": "Controllers\\Cliente.cs",
+              "ToolTip": "C:\\Users\\hc_18\\OneDrive\\Escritorio\\Deber_Facturacion\\Imprecion_Facturacion_Backend\\Controllers\\Cliente.cs",
+              "RelativeToolTip": "Controllers\\Cliente.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T22:41:05.653Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
